@@ -40,6 +40,7 @@ Kiku/
 ├── cloud/                      # Self-hosted Cloudflare Workers (api + web) + D1 + R2
 ├── shared-mock/                # Built-in Welcome & Guide library embedded by core/build.rs
 ├── skills/kiku/                # Agent skill (`SKILL.md` + `references/guide.md`)
+├── website/                    # Static one-page download site & in-site docs (`website/docs/`)
 ├── packaging/                  # Platform packaging (Windows .iss, Linux .desktop, AUR, etc.)
 ├── scripts/                    # Release & packaging scripts (macOS, Windows, Linux)
 ├── .github/workflows/          # GitHub Actions (`release.yml`)
@@ -150,3 +151,4 @@ MACOSX_DEPLOYMENT_TARGET=13.0 cargo build --release -p kiku -p kiku_cli
 > **Cleanup**: Always remove `.DS_Store`, `__pycache__`, `*.pyc`, `*.tmp`, `*.bak`, and any staging files before committing.
 > **Git Commits & Pushes**: Every time code is pushed, always write a clear, proper commit description summarizing what changed and why.
 > **Releases**: Whenever the user asks to push a release, always write proper, well-structured release notes (in `CHANGELOG.md` and on the GitHub Release) summarizing all new features, improvements, and fixes.
+> **Website & Docs Sync**: Whenever `README.md`, `cloud/README.md`, `skills/kiku/SKILL.md`, or `CHANGELOG.md` are updated, always keep the corresponding pages in `website/docs/` (`getting-started.html`, `cloudflare-sync.html`, `agent-cli.html`, `changelog.html`) in sync (and vice versa).

@@ -1,4 +1,4 @@
-![Kiku](docs/images/banner.png)
+![Kiku](assets/branding/banner.png)
 
 <h1 align="center">Kiku</h1>
 
@@ -46,7 +46,6 @@ Kiku/
 ├── scripts/              # Build, release, packaging, and verification scripts
 ├── skills/kiku/          # AI agent skill definition and reference guide
 ├── shared-mock/          # Built-in welcome & guide library
-├── docs/                 # Architecture, design specs, format docs, and release notes
 └── vendor/               # Vendored GPUI and platform crates
 ```
 
@@ -108,9 +107,9 @@ Kiku lets you sync your folders across devices using your own free Cloudflare ac
 
 ### Connect in Kiku
 1. Paste your Worker URL into **Settings › Sync › Custom Sync Server URL** and your token into **Sync Token**.
-2. Click **Sync All Folders** (or toggle individual folders) to upload/download your notes. Existing matching files are automatically skipped.
+2. Click **Restore** (or toggle individual folders) to upload/download your notes. Existing matching files are automatically skipped.
 
-See [cloud/README.md](cloud/README.md) and [docs/design/cloud-sync.md](docs/design/cloud-sync.md) for deployment details.
+See [cloud/README.md](cloud/README.md) for deployment details.
 
 ---
 
@@ -124,18 +123,14 @@ kiku-cli find "meeting"
 kiku-cli read "Kiku Notes/Welcome to Kiku"
 ```
 
-See [docs/AGENT_INSTALL.md](docs/AGENT_INSTALL.md) and [skills/kiku/SKILL.md](skills/kiku/SKILL.md) for details.
+See [skills/kiku/SKILL.md](skills/kiku/SKILL.md) for details.
 
 ---
 
 ## Documentation
 
-- [Architecture Overview](docs/ARCHITECTURE.md)
-- [Document Format (DocxXML)](docs/FORMAT.md)
-- [Themes & Styling](docs/THEMES.md)
-- [Fonts](docs/FONTS.md)
-- [Performance Notes](docs/PERFORMANCE.md)
-- [AI Agent Setup](docs/AGENT_INSTALL.md)
+- [Cloudflare Sync Guide](cloud/README.md)
+- [AI Agent Skill & CLI](skills/kiku/SKILL.md)
 - [Contributing Guide](CONTRIBUTING.md)
 - [Security Policy](SECURITY.md)
 - [Code of Conduct](CODE_OF_CONDUCT.md)
